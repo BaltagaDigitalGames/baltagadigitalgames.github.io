@@ -23,3 +23,5 @@ footer{max-width:760px;margin:0 auto;padding:20px;color:#6b5d54;font-size:.85rem
 .stores img{height:56px;width:auto;display:block}
 .stores #gp img{height:83px;margin:-13px -10px}
 .game .where{margin-top:10px;color:#a4161a;font-weight:600;font-size:.85rem}
+
+.pause{background:#fff;border:1px solid #f0dcd0;border-radius:16px;padding:18px 22px;margin:0 0 28px}.pause h2{margin:0 0 6px;font-size:1.2rem}.pause p{margin:0;line-height:1.5}.pause a{color:#a3262a;font-weight:600}
