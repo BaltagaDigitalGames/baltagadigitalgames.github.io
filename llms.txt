@@ -3,6 +3,7 @@
 > Baltaga Digital Games is an indie mobile games studio from Moldova (company: Baltaga Digital SRL). It makes calm, free puzzle games for iPhone and Android. A new pause test video every day on Instagram and TikTok (@baltagadigitalgames).
 
 ## Games
+- [Hemmed: Slime Puzzle](https://play.google.com/store/apps/details?id=com.baltagadigital.hemmed): a block puzzle where you box slimes in with crates until they pop; trap a whole group for a giant score, new daily board every day. Free on Google Play; iPhone coming soon.
 - [Threadle: Thread Sort Puzzle](https://play.google.com/store/apps/details?id=com.baltagadigital.threadle): a calm colour thread sort puzzle; sort yarn onto spools and stitch folk embroidery from many countries. Free on Google Play; iPhone coming soon.
 - [Petalbrook: Cozy Merge Story](https://play.google.com/store/apps/details?id=com.baltagadigital.bloomwood): a cosy merge garden game; merge flowers and treats to restore grandma's storybook gardens. Free on Google Play and the [App Store](https://apps.apple.com/app/id6842410791).
 - [Fibbers: Logic Detective](https://play.google.com/store/apps/details?id=com.baltagadigital.fibbers): logic deduction puzzles; cute animal suspects, one statement each, find who is lying. New case every day. Free on Google Play; iPhone coming soon.
